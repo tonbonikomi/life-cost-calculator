@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background: #fafaf9;
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Range slider – minimal */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 9999px;
+  background: #e5e7eb;
+  outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #111827;
+  cursor: pointer;
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 1px #111827;
+}
+input[type="range"]::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #111827;
+  cursor: pointer;
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 1px #111827;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-full px-5 py-2.5 text-sm font-medium transition;
+}
+.btn-primary {
+  @apply bg-ink text-white hover:bg-black disabled:opacity-40;
+}
+.btn-ghost {
+  @apply bg-white border border-line text-ink hover:bg-gray-50;
+}
+.card {
+  @apply rounded-2xl border border-line bg-white;
+}
+.label {
+  @apply text-sm font-medium text-ink;
+}
+.hint {
+  @apply text-xs text-subtle;
+}
+.num {
+  font-variant-numeric: tabular-nums;
+}
