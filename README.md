@@ -53,6 +53,11 @@ components/     UI コンポーネント
 lib/            計算ロジック・定数・i18n
 ```
 
+## 関連ツール
+
+- `timee-tracker/` … タイミーの求人・勤務実績・メッセージ送信状況をスプレッドシートに集約し、
+  やり忘れをリマインドする Google Apps Script。詳細は [timee-tracker/README.md](timee-tracker/README.md)。
+
 ## ライセンス
 
 社内利用想定。公開時は別途ライセンスを定めること。

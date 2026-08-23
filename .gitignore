@@ -5,3 +5,6 @@ out
 .DS_Store
 *.log
 *.tsbuildinfo
+
+# Apps Script (timee-tracker)
+timee-tracker/.clasp.json
